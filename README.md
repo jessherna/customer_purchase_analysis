@@ -59,7 +59,6 @@ This project presents a detailed analysis of customer purchase patterns, demogra
 ## 🛠️ Tools Used
 
 - **Power BI**: Dashboard creation and visualization
-- **Python/R**: Data preprocessing and analysis
 - **CSV**: Data storage format
 
 ## 📈 Dashboard Features
